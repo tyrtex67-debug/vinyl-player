@@ -1,0 +1,35 @@
+name: vinyl_music_player
+description: Современный музыкальный плеер с виниловой пластинкой, темная тема, глассморфизм, Deezer API и локальные треки.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.16.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  just_audio: ^0.9.38
+  just_audio_background: ^0.0.1-beta.7
+  audio_session: ^0.1.16
+
+  file_picker: ^6.1.1
+  audiotags: ^4.0.0
+  http: ^1.2.2
+  palette_generator: ^0.3.4
+
+  shared_preferences: ^2.2.3
+  path_provider: ^2.1.2
+  permission_handler: ^11.3.1
+  path: ^1.9.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
