@@ -10,26 +10,26 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  cupertino_icons: ^1.0.8
+  cupertino_icons: any
 
-  just_audio: ^0.9.38
-  just_audio_background: ^0.0.1-beta.7
-  audio_session: ^0.1.16
+  just_audio: any
+  just_audio_background: any
+  audio_session: any
 
-  file_picker: ^6.1.1
-  audiotags: ^4.0.0
-  http: ^1.2.2
-  palette_generator: ^0.3.3
+  file_picker: any
+  audiotags: any
+  http: any
+  palette_generator: any
 
-  shared_preferences: ^2.2.3
-  path_provider: ^2.1.2
-  permission_handler: ^11.3.1
-  path: ^1.9.0
+  shared_preferences: any
+  path_provider: any
+  permission_handler: any
+  path: any
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
-  flutter_lints: ^3.0.1
+  flutter_lints: any
 
 flutter:
   uses-material-design: true
