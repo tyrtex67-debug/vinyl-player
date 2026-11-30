@@ -23,7 +23,7 @@ dependencies:
 
   shared_preferences: any
   path_provider: any
-  permission_handler: any
+  permission_handler: ^11.3.1
   path: any
 
 dev_dependencies:
