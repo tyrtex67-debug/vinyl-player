@@ -36,7 +36,6 @@ jobs:
       - name: Analyze code
         run: flutter analyze --no-fatal-infos
         
-        
       - name: Build APK
         run: flutter build apk --release
 
