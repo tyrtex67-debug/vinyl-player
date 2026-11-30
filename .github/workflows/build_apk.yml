@@ -27,7 +27,10 @@ jobs:
       - name: Generate missing Android/iOS platform files
         run: flutter create .
 
-      - name: Get dependencies
+      - name: Fix pubspec versions
+        run: sed -i 's/\^0.3.4/any/g' pubspec.yaml
+
+      - name: Install packages
         run: flutter pub get
 
       - name: Build APK
